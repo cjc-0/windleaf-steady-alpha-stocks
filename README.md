@@ -1,6 +1,10 @@
 # WindLeaf Steady Alpha (`predicted-stocks-week-01`)
 
-Autonomous US equities paper-trading bot built for the `make.fun` **predicted-stocks-week-01** competition.
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/cjc-0/windleaf-steady-alpha-stocks/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/cjc-0/windleaf-steady-alpha-stocks/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
+Autonomous US equities paper-trading bot built for the [make.fun `predicted-stocks-week-01`](https://make.fun/bounty/predicted-stocks-week-01) competition.
 
 ## Strategy Summary
 - **Objective**: Maximize annualized `MPPM(gamma = 10)` across regular NYSE trading sessions (Mon Dec 28, Tue Dec 29, Wed Dec 30, 2026) while strictly suppressing left-tail drawdowns.
